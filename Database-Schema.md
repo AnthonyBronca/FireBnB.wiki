@@ -1,4 +1,5 @@
-![Database Diagram](https://github.com/AnthonyBronca/FireBnB/assets/95654116/130ccd90-5ebc-4825-be6a-49b0aa326f6f)
+
+![Database Schema Diagram](https://github.com/AnthonyBronca/FireBnB/assets/95654116/963c459c-9559-4b1e-a6b6-1dc6ff57d277)
 
 ```sql
 Table images {
