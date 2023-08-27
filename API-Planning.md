@@ -54,8 +54,11 @@ Require Authentication: true
 Request
 
 Method: GET
+
 URL: /user
+
 Body: none
+
 Successful Response when there is a logged in user
 
 Status Code: 200
