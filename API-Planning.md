@@ -55,7 +55,7 @@ Request
 
 Method: GET
 
-URL: /user
+URL: /session
 
 Body: none
 
