@@ -15,6 +15,7 @@ Table users {
   username varchar
   email varchar
   bio varchar
+  isHost boolean
   created_at timestamp
   update_at timestamp
 }
