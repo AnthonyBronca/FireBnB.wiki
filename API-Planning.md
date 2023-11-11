@@ -75,7 +75,8 @@ Body:
     "firstName": "John",
     "lastName": "Smith",
     "email": "john.smith@gmail.com",
-    "username": "JohnSmith"
+    "username": "JohnSmith",
+    "isHost": true
   } 
 }
 ```
@@ -134,7 +135,8 @@ Body:
     "firstName": "John",
     "lastName": "Smith",
     "email": "john.smith@gmail.com",
-    "username": "JohnSmith"
+    "username": "JohnSmith",
+    "isHost": true
   } 
 }
 ```
@@ -198,7 +200,8 @@ Body:
   "lastName": "Smith",
   "email": "john.smith@gmail.com",
   "username": "JohnSmith",
-  "password": "secret password"
+  "password": "secret password",
+  "isHost": true,
 }
 ```
 
@@ -218,7 +221,8 @@ Body:
     "firstName": "John",
     "lastName": "Smith",
     "email": "john.smith@gmail.com",
-    "username": "JohnSmith"
+    "username": "JohnSmith",
+    "isHost": true
   }
 }
 ```
